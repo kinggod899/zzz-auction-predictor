@@ -41,6 +41,23 @@
 
 > 完整改动记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+## 零、不想装环境？直接下免安装包
+
+到 [Releases](https://github.com/kinggod899/zzz-auction-predictor/releases/latest) 下载
+`ZZZ-Auction-Predictor-v0.4.0-win64.zip`（约 118 MB），解压后：
+
+- 双击 **`启动.bat`** —— 浏览器控制台模式
+- 双击 **`启动悬浮窗.bat`** —— 悬浮窗模式（单屏推荐）
+
+不需要装 Python、不需要联网、不需要管理员权限。首次启动约 5~10 秒（在加载 OCR 模型），之后很快。
+
+> 免安装包由 PyInstaller 打包，**未签名**，部分杀毒软件可能拦一下，加信任即可。
+> 想自己从源码打包：`uv pip install pyinstaller`，然后
+> `.venv/Scripts/python.exe -m PyInstaller packaging/zzz_auction.spec`，
+> 最后把 `data/` 目录复制到产物目录（`dist/ZZZ-Auction-Predictor/`）旁边。
+
+---
+
 ## 一、怎么启动
 
 双击 **`启动.bat`** 即可（首次会自动下载依赖，约 1~3 分钟）。
